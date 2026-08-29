@@ -16,8 +16,6 @@ If your `ANTHROPIC_BASE_URL` isn't z.ai, the script prints nothing and Claude Co
 Requirements: macOS, Python 3 (ships with the dev tools).
 
 ```bash
-![Uploading Screenshot 2026-08-29 at 12.24.05 PM.png…]()
-
 git clone https://github.com/arshzip/claude-code-statusline.git ~/.claude/statusline-claude-code
 chmod +x ~/.claude/statusline-claude-code/statusline.sh
 ```
