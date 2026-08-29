@@ -100,5 +100,5 @@ if ts:
     reset = f"{h}h{m:02d}m" if h else f"{m}m"
 
 tail = f" · resets in {reset}" if reset else ""
-print(f"\033[2m · \033[0m{color}{round(pct)}%\033[0m\033[2m hourly{tail}\033[0m")
+print(f"\033[2m · \033[0m{color}{round(pct)}%\033[0m\033[2m 5hr limit{tail}\033[0m")
 PYEOF
